@@ -10,8 +10,8 @@
 
 Нашли баг? Помогите нам стать лучше!
 
-1. Проверьте [существующие Issues](../../issues)
-2. [Создайте Bug Report](../../issues/new?template=bug_report.yml)
+1. Проверьте [существующие Issues](https://github.com/scrollDynasty/caloriesapp/issues)
+2. [Создайте Bug Report](https://github.com/scrollDynasty/caloriesapp/issues/new?template=bug_report.yml)
 3. Укажите версию, ОС и шаги воспроизведения
 
 **Что указать в отчете:**
@@ -26,7 +26,7 @@
 
 Есть идея для новой функции?
 
-1. [Создайте Feature Request](../../issues/new?template=feature_request.yml)
+1. [Создайте Feature Request](https://github.com/scrollDynasty/caloriesapp/issues/new?template=feature_request.yml)
 2. Опишите проблему, которую решит ваша идея
 3. Предложите возможное решение
 
@@ -39,7 +39,7 @@
 Нашли уязвимость? **Не создавайте публичный Issue!**
 
 **Куда сообщать:**
-- [Security Advisory](../../security/advisories/new) — приватный отчет через GitHub
+- [Security Advisory](https://github.com/scrollDynasty/caloriesapp/security/advisories/new) — приватный отчет через GitHub
 - Email: **info@yeb-ich.com** — если предпочитаете email
 
 **Что произойдет:**
@@ -47,17 +47,17 @@
 - Создадим исправление
 - Опубликуем информацию после патча
 
-Подробнее в [SECURITY.md](../../blob/master/SECURITY.md)
+Подробнее в [SECURITY.md](https://github.com/scrollDynasty/caloriesapp/blob/master/SECURITY.md)
 
 ---
 
 ## ❓ Частые вопросы
 
 ### Где скачать приложение?
-Последние версии доступны в разделе [Releases](../../releases).
+Последние версии доступны в разделе [Releases](https://github.com/scrollDynasty/caloriesapp/releases).
 
 ### Как сообщить о баге?
-Используйте [Bug Report Template](../../issues/new?template=bug_report.yml).
+Используйте [Bug Report Template](https://github.com/scrollDynasty/caloriesapp/issues/new?template=bug_report.yml).
 
 ### Можно ли посмотреть исходный код?
 Нет, это закрытый проект. Исходный код не публикуется.
@@ -69,16 +69,16 @@
 
 ## 📞 Контакты
 
-- **Вопросы и обсуждения** — [Discussions](../../discussions)
-- **Баги** — [Bug Report](../../issues/new?template=bug_report.yml)
-- **Идеи** — [Feature Request](../../issues/new?template=feature_request.yml)
+- **Вопросы и обсуждения** — [Discussions](https://github.com/scrollDynasty/caloriesapp/discussions)
+- **Баги** — [Bug Report](https://github.com/scrollDynasty/caloriesapp/issues/new?template=bug_report.yml)
+- **Идеи** — [Feature Request](https://github.com/scrollDynasty/caloriesapp/issues/new?template=feature_request.yml)
 - **Безопасность** — info@yeb-ich.com
 
 ---
 
 <div align="center">
 
-**[← Назад к проекту](../../)**
+**[← Назад к проекту](https://github.com/scrollDynasty/caloriesapp)**
 
 *Обновлено: February 2026*
 
